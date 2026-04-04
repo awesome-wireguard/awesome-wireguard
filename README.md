@@ -23,6 +23,7 @@
 ## Tools
 
 - [wg-make](https://github.com/tevino/wg-make) - A tool to help set up WireGuard based networks. Currently, it generates configurations for peers according to a single configuration file.
+- [WgDashboard++](https://github.com/polumish/wgdashboard-plus-plus) - Web dashboard for managing WireGuard networks (fork of WGDashboard) with client self-service portal, density settings, dual-column peer view, and OPNsense integration. Docker image available.
 
 ## Contribute
 
