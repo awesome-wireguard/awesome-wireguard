@@ -20,6 +20,10 @@
 - [Quick Start](https://www.wireguard.com/quickstart/) - Official Quick Start
 - [How to easily configure WireGuard](https://www.stavros.io/posts/how-to-configure-wireguard/)
 
+### Troubleshooting
+
+- [WireGuard handshake troubleshooting](https://www.vpnsmith.com/en/blog/wireguard-handshake-troubleshooting-2026) - Step-by-step fixes for "Handshake did not complete after 5 seconds", reading `wg show latest-handshakes`, MTU, firewall and endpoint checks.
+
 ## Tools
 
 - [wg-make](https://github.com/tevino/wg-make) - A tool to help set up WireGuard based networks. Currently, it generates configurations for peers according to a single configuration file.
